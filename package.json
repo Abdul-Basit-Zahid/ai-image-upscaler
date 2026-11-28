@@ -1,0 +1,22 @@
+{
+    "name": "ai-image-upscaler",
+    "version": "0.1.0",
+    "description": "Upscale images to 4+ megapixels for print, screens and stock photo size requirements with Real-ESRGAN.",
+    "type": "module",
+    "main": "src/main.js",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "node --test \"test/*.test.js\""
+    },
+    "author": "",
+    "license": "ISC",
+    "private": true,
+    "dependencies": {
+        "apify": "^3.8.0",
+        "onnxruntime-node": "^1.31.1",
+        "sharp": "^0.35.5"
+    }
+}

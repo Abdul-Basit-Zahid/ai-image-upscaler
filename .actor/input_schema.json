@@ -1,0 +1,59 @@
+{
+    "title": "AI Image Upscaler",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "imageUrls": {
+            "title": "Image URLs",
+            "type": "array",
+            "description": "Public links to JPG, PNG or WebP images, one per line. The word sample uses a small test picture that comes with the Actor.",
+            "editor": "stringList",
+            "prefill": ["sample"]
+        },
+        "targetMegapixels": {
+            "title": "Target size (megapixels)",
+            "type": "integer",
+            "description": "Each image is upscaled until it has at least this many megapixels. 4 MP is a common minimum for stock photo sites; 8 MP suits 4K and A4 prints; 16 MP or more suits large prints. Maximum 32 MP and 10x enlargement per side. The price depends on the size of your original, not on this target.",
+            "minimum": 1,
+            "maximum": 32,
+            "default": 4
+        },
+        "outputFormat": {
+            "title": "Output format",
+            "type": "string",
+            "description": "JPG is accepted by all stock sites and keeps files small. PNG is lossless and keeps transparency.",
+            "editor": "select",
+            "enum": ["jpg", "png", "webp"],
+            "enumTitles": ["JPG", "PNG (lossless, keeps transparency)", "WebP (keeps transparency)"],
+            "default": "jpg"
+        },
+        "skipIfLargeEnough": {
+            "title": "Skip images that are already big enough",
+            "type": "boolean",
+            "description": "Images that already meet the target size are left as they are and not charged.",
+            "default": true
+        },
+        "datasetId": {
+            "title": "Dataset with image URLs",
+            "type": "string",
+            "description": "Upscale every image in a dataset, for example the output of a scraper. When you connect this Actor as an integration, use {{resource.defaultDatasetId}} to upscale the images from the run that triggered it.",
+            "editor": "resourcePicker",
+            "resourceType": "dataset",
+            "resourcePermissions": ["READ"],
+            "sectionCaption": "Images from a dataset"
+        },
+        "urlField": {
+            "title": "Image URL field",
+            "type": "string",
+            "description": "The dataset field that holds the image URL, for example \"imageUrl\" or \"images/0\". Leave empty to detect common names automatically.",
+            "editor": "textfield"
+        },
+        "maxImages": {
+            "title": "Max images",
+            "type": "integer",
+            "description": "Process at most this many images. 0 means all.",
+            "minimum": 0,
+            "default": 0
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "inputUrl": { "type": "string", "description": "The original image." },
+            "status": { "type": "string", "description": "upscaled, skipped (already big enough), skipped-limit, failed or not-processed." },
+            "outputUrl": { "type": "string", "description": "Download link to the upscaled image." },
+            "outputKey": { "type": "string", "description": "Key of the image in the run's key-value store." },
+            "inputWidth": { "type": "integer" },
+            "inputHeight": { "type": "integer" },
+            "inputMegapixels": { "type": "number" },
+            "outputWidth": { "type": "integer" },
+            "outputHeight": { "type": "integer" },
+            "outputMegapixels": { "type": "number" },
+            "upscaleFactor": { "type": "number" },
+            "billedMegapixels": { "type": "integer", "description": "Megapixels of the original that were charged." },
+            "reachesTarget": { "type": "boolean", "description": "Whether the output meets the target size." },
+            "targetMegapixels": { "type": "number" },
+            "outputFormat": { "type": "string" },
+            "message": { "type": "string" },
+            "error": { "type": "string", "description": "Why the image failed. Failed images are not charged." }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Upscaled images",
+            "transformation": {
+                "fields": ["outputUrl", "status", "inputWidth", "inputHeight", "outputWidth", "outputHeight", "outputMegapixels", "upscaleFactor", "inputUrl", "message", "error"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "outputUrl": { "label": "Upscaled image", "format": "image" },
+                    "inputUrl": { "label": "Original", "format": "link" },
+                    "outputMegapixels": { "label": "Output MP", "format": "number" },
+                    "upscaleFactor": { "label": "Factor", "format": "number" }
+                }
+            }
+        }
+    }
+}

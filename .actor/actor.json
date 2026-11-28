@@ -1,0 +1,18 @@
+{
+    "actorSpecification": 1,
+    "name": "ai-image-upscaler",
+    "title": "AI Image Upscaler for Stock & Print (4K, 4+ MP)",
+    "description": "Upscale photos and AI images to 4, 8, 16 or 32 megapixels with Real-ESRGAN AI, for print, 4K screens and stock photo size requirements. No API key needed. Batch from URLs or any dataset. Images already big enough and failed images are free.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "minMemoryMbytes": 2048,
+    "maxMemoryMbytes": 16384,
+    "defaultMemoryMbytes": 4096,
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile",
+    "readme": "../README.md"
+}
