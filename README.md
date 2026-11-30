@@ -1,19 +1,13 @@
 # AI Image Upscaler for Stock & Print
 
-[![Apify Store](https://img.shields.io/badge/Apify%20Store-Run%20Actor-FF9800?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/abzalp/ai-image-upscaler)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
-[![Free Tier Supported](https://img.shields.io/badge/Free%20Tier-5%20USD%20Monthly-brightgreen?style=for-the-badge)](https://apify.com/abzalp/ai-image-upscaler)
+Upscale photos and AI-generated images to **4, 8, 16 or up to 32 megapixels** with the Real-ESRGAN AI model. Reach the 4 MP size that stock photo sites commonly ask for, make 4K wallpapers, or prepare files for print. **No third-party AI key needed.** Paste links or process a whole dataset. **Images that are already big enough, and images that fail, are free.**
 
-> 🚀 **[Run this Actor on Apify Store](https://apify.com/abzalp/ai-image-upscaler)** — Instant cloud execution with zero setup, zero proxies needed, and free monthly credits.
-
-
-
-Upscale photos and AI-generated images to **4, 8, 16 or up to 32 megapixels** with the Real-ESRGAN AI model. Reach the 4 MP size that stock photo sites commonly ask for, make 4K wallpapers, or prepare files for print. **No API key or account needed.** Paste links or process a whole dataset. **Images that are already big enough, and images that fail, are free.**
+> ⚠️ **Not for small text.** The AI can change the shape of small letters and numbers, so words can come out wrong. Do not use it for documents, screenshots, labels or anything where exact detail matters. The built-in sample shows this in its small line of text.
 
 **What you get**
 
 - 🎯 **Pick a size, not a factor:** choose a target in megapixels and each image is upscaled just enough to reach it, whatever its starting size.
-- 🖼️ **Real AI restoration:** sharpens edges and removes JPEG blockiness and blur instead of just stretching pixels. The AI reads your picture at its full size: it's never shrunk first.
+- 🖼️ **Real AI restoration:** sharpens edges and can reduce JPEG blockiness and blur instead of just stretching pixels. The AI reads your picture at its full size: it's never shrunk first.
 - 🔑 **Nothing to set up:** the AI runs inside the Actor, so there's no third-party key or subscription.
 - 📦 **Batches:** many image URLs at once, or every image in a dataset, for example from a product or real estate scraper.
 - 💸 **Simple pricing:** you pay by the size of your **original**, so a bigger target doesn't cost more. Images already at the target size are skipped for free, and failed images are never charged.
@@ -116,16 +110,11 @@ Upscaling uses the **Real-ESRGAN** model `realesr-general-x4v3` by Xintao Wang e
 
 Images are processed inside your own Apify run and never sent to a third-party AI service. Results are stored in your run storage. The Actor runs with **limited permissions**: it can only read the dataset you choose.
 
-
 ---
 
-## 🔗 Related Developer Tools & Ecosystem
+## More tools by the same developer
 
-Extend your automation workflows with our companion tools on the Apify Store:
-
-* 📄 **[YouTube Transcript & Subtitle Extractor](https://apify.com/abzalp/youtube-transcript-extractor)** — Extract clean video transcripts in Markdown & JSON for AI and LLMs.
-* 📊 **[Google Sheets Sync & Importer](https://apify.com/abzalp/google-sheets-sync)** — Automatically export and append Apify dataset rows directly to Google Sheets.
-* 📑 **[Dataset to Excel Report Generator](https://apify.com/abzalp/dataset-to-excel-report)** — Convert raw scraping datasets into styled, formatted Excel (.xlsx) reports with auto-filters.
-* 📸 **[Website Screenshot & PDF Capture API](https://apify.com/abzalp/website-screenshot)** — Capture full-page screenshots and PDFs with mobile/retina presets and ad-blocking.
-* 🖼️ **[AI Image Upscaler & Enhancer](https://apify.com/abzalp/ai-image-upscaler)** — Upscale low-resolution photos and images to 4K Ultra HD.
-* 🎥 **[Video Compressor & Audio Extractor](https://apify.com/abzalp/video-compressor-converter)** — Fast video compression, format conversion, and clean MP3 audio extraction.
+- [Google Sheets Export & Sync](https://apify.com/abzalp/google-sheets-sync): send an Apify dataset to a Google Sheet.
+- [Dataset to Excel Report Generator](https://apify.com/abzalp/dataset-to-excel-report): turn a dataset or file into an Excel report and CSV copy.
+- [Website Screenshot & PDF](https://apify.com/abzalp/website-screenshot): capture web pages as images or PDFs.
+- [Video Compressor & Converter](https://apify.com/abzalp/video-compressor-converter): compress, convert and trim your own videos.

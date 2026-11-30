@@ -64,3 +64,8 @@ A name that changes between the check and the connection was tested only on this
 ## Rebuilding the model (only if needed)
 
 `model/realesr-general-x4v3.onnx` was converted from the official weights (GitHub release v0.2.5.0, SHA-256 `8dc7edb9…96292`) with `model/export.py`. The ONNX output matched PyTorch to within 0.000004.
+
+
+## 30 November 2026: listing text correction
+
+- Added a warning: the AI can change small letters and numbers. Listing text made more careful. The tool itself is unchanged. Removed the badge header and the link to the switched-off YouTube Transcript tool.

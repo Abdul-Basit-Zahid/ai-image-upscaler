@@ -1,5 +1,9 @@
 # Changelog
 
+## Listing correction (30 November 2026)
+
+- Added a warning: the AI can change small letters and numbers. Listing text made more careful. The tool itself is unchanged.
+
 ## Security fix (28 November 2026)
 
 - Image links that point to private or local network addresses are now refused however the address is written, on the first link and after redirects. The address is checked again at the moment of connecting. Refused images are marked failed and not charged.

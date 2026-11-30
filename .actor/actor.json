@@ -1,8 +1,8 @@
 {
     "actorSpecification": 1,
     "name": "ai-image-upscaler",
-    "title": "AI Image Upscaler for Stock & Print (4K, 4+ MP)",
-    "description": "Upscale photos and AI images to 4, 8, 16 or 32 megapixels with Real-ESRGAN AI, for print, 4K screens and stock photo size requirements. No API key needed. Batch from URLs or any dataset. Images already big enough and failed images are free.",
+    "title": "AI Image Upscaler (4 to 32 MP)",
+    "description": "Enlarge photos and artwork to about 4 to 32 megapixels with Real-ESRGAN. Not suited to small text; fine detail can change. Size limits apply.",
     "version": "0.1",
     "buildTag": "latest",
     "minMemoryMbytes": 2048,
