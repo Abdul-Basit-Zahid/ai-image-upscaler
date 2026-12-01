@@ -1,5 +1,9 @@
 # Changelog
 
+## 1 Dec 2026
+
+- Added a description of the files a run saves, so they are labelled on Apify. The way the tool works is unchanged.
+
 ## Listing correction (30 November 2026)
 
 - Added a warning: the AI can change small letters and numbers. Listing text made more careful. The tool itself is unchanged.

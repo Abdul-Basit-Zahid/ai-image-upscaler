@@ -1,0 +1,16 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Upscaler run files",
+  "collections": {
+    "images": {
+      "keyPrefix": "upscaled-",
+      "title": "Enlarged pictures",
+      "description": "One enlarged picture for each successful input."
+    },
+    "summary": {
+      "key": "OUTPUT",
+      "title": "Run summary",
+      "description": "Counts and settings for the finished run."
+    }
+  }
+}
